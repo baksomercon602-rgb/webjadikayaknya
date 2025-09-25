@@ -1,0 +1,211 @@
+/* contact.css - simple dark theme, accent #ed66ff */
+:root{
+  --bg: #070707;
+  --card: rgba(255,255,255,0.02);
+  --muted: #bfbfbf;
+  --accent: #e100ff;
+  --maxw: 1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+  background: linear-gradient(180deg,#030303,var(--bg));
+  color:#ffffff;
+  -webkit-font-smoothing:antialiased;
+  padding:36px 20px;
+}
+
+/* container */
+.container{max-width:var(--maxw);margin:0 auto}
+
+/* header */
+.contact-header{ text-align:center;margin-bottom:22px }
+.contact-header h1{ font-size:36px;margin:0 0 6px 0 }
+.contact-header .subtitle{ color:var(--muted); margin:0 }
+
+/* layout grid */
+.contact-grid{
+  display:grid;
+  grid-template-columns: 380px 1fr;
+  gap:32px;
+  align-items:start;
+}
+
+/* responsive */
+@media (max-width:980px){
+  .contact-grid{ grid-template-columns: 1fr; }
+}
+
+/* cards */
+.card{
+  background: var(--card);
+  border-radius:12px;
+  padding:18px;
+  box-shadow: 0 12px 40px #000000;
+  border: 1px solid #ed66ff;
+}
+
+/* info list */
+.info-list{ list-style:none;padding:0;margin:12px 0 0 0;color:var(--muted) }
+.info-list li{ margin:10px 0; line-height:1.45 }
+.info-list a{ color:var(--accent); text-decoration:none; display:inline-block }
+.info-list a:hover{ text-decoration:underline; }
+
+/* social row */
+.social-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:14px;
+}
+
+.social-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:8px 12px;
+  border-radius:10px;
+  background: rgba(255,255,255,0.02);
+  color:var(--muted);
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,0.03);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s;
+}
+
+.social-btn i{
+  font-size:18px;
+  color:var(--accent);
+  display:inline-block;
+  width:26px; text-align:center;
+}
+
+/* hover */
+.social-btn:hover{
+  transform: translateY(-6px);
+  background: white;
+  box-shadow: 0 10px 30px #ed66ff;
+  color: #ed66ff;
+}
+
+/* form */
+.form-card h2{ margin:0 0 12px 0 }
+label{ display:block;margin-bottom:12px; font-size:14px; color:var(--muted) }
+input[type="text"], input[type="email"], textarea {
+  width:100%;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.04);
+  background: rgba(255,255,255,0.02);
+  color:#fff;
+  resize:vertical;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+input:focus, textarea:focus {
+  box-shadow: 0 6px 20px rgba(237,102,255,0.12);
+  border-color: rgba(237,102,255,0.55);
+}
+
+/* buttons */
+.btn{ padding:10px 14px; border-radius:10px; cursor:pointer; border:none; font-weight:600 }
+.btn.primary{ background: linear-gradient(90deg,var(--accent), #ff66ff); color:#111; box-shadow:0 12px 36px rgba(237,102,255,0.08) }
+.btn.ghost{ background:transparent; color:var(--muted); border:1px solid rgba(255,255,255,0.04) }
+
+/* form-row */
+.form-row{ display:flex; gap:12px; margin-top:8px; align-items:center }
+
+/* form message */
+.form-msg{ margin-top:10px; color:var(--muted) }
+
+/* small screens tweak */
+@media (max-width:580px){
+  .social-btn .label{ display:none }
+  .contact-grid{ gap:18px }
+}
+.navbar {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  text-align-last: right;
+  margin-right: 400px;
+  color: white;
+}
+
+.logo span {
+  color: #ed00ff;
+}
+
+.navbar nav a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #ff00fe;
+}
+
+.icons a {
+  margin-left: 15px;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.icons a:hover {
+  color: red;
+}
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: black;
+}
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  padding: 5px 0;
+}
+
+.navbar nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s;
+}
+
+.navbar nav ul li a:hover::after {
+  width: 107%;
+}

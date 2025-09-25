@@ -1,0 +1,303 @@
+.title {
+    color: green;
+}
+/* style.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  text-align-last: right;
+  margin-right: 400px;
+  color: white;
+}
+
+.logo span {
+  color: #ed00ff;
+}
+
+.navbar nav a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #ff00fe;
+}
+
+.icons a {
+  margin-left: 15px;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.icons a:hover {
+  color: red;
+}
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: black;
+}
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  padding: 5px 0;
+}
+
+.navbar nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s;
+}
+
+.navbar nav ul li a:hover::after {
+  width: 107%;
+}
+.text h1 {
+  text-align: center;
+  font-size: 20px;
+  font-family:cursive;
+  color: rgb(219, 23, 218);
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.text p {
+  text-align: center;
+  text-align-last: center;
+  font-size: 15px;
+  font-family: calibri;
+  color: #f0f0f0;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  overflow: hidden;
+  transition: all 0.4s ease; /* kasih transisi halus */
+  opacity: 1;
+  transform: scale(1);
+  max-height: 500px; /* kira² tinggi maksimum card lu */
+  border-radius: 20px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #2a2a2a;
+  box-shadow: 0 0 20px 5px #ed66ff;
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+}
+
+.card img:hover {
+  transform: scale(1.05); /* efek zoom */
+}
+
+.card-content {
+  padding: 9px;
+  text-align: left;
+  border-radius: 20px;
+}
+
+.card-content h3 {
+  margin: 5px 0;
+  font-size: 16px;
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: black;
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 13px;
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: black;
+}
+.card.hidden {
+  opacity: 0;
+  transform: scale(0.9);
+  max-height: 0;        /* biar bisa animasi “nutup” */
+  pointer-events: none; /* ga bisa diklik pas disembunyiin */
+}
+
+.show-more {
+  text-align: right;
+  margin-right: 28px;
+  margin-bottom: 20px
+}
+
+.show-more button {
+  padding: 10px 20px;
+  background: #ffffff;
+  border: none;
+  border-radius: 20px;
+  color: #d606ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.show-more button:hover {
+  background: #d606ff;
+  color: white;
+}
+.grid .card a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #f7f6f6;
+  text-decoration-thickness: 2px;
+}
+.click-heart {
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(1);
+  font-size: 80px;               /* ukuran love */
+  color: rgba(255,255,255,0.8);  /* putih agak transparan */
+  text-shadow: 
+    0 0 6px rgba(255,255,255,0.6),
+    0 0 12px rgba(255,255,255,0.5),
+    0 0 24px rgba(255,255,255,0.4);
+  opacity: 0;
+  animation: heartPop 1s ease forwards;
+}
+
+@keyframes heartPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.6);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -80%) scale(0.9);
+  }
+}
+.footer {
+  background: rgba(0, 0, 0, 0.7);
+  color: #ddd;
+  padding: 30px 20px;
+  margin-top: 40px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer h3 {
+  margin-bottom: 10px;
+  color: #ff0ad6; /* biar nyambung sama tema lo */
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer .copyright {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
+.card {
+  transition: opacity 0.4s ease, max-height 0.4s ease, transform 0.4s ease;
+  overflow: hidden;
+}
+
+.card.hidden {
+  opacity: 0;
+  max-height: 0;
+  transform: scale(0.95);
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow: hidden;
+  color: white;
+}
+
+/* wadah bintang */
+.stars, .shooting-stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* bintang titik kecil */
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  box-shadow: 0 0 6px white;
+  animation: twinkle 2s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+

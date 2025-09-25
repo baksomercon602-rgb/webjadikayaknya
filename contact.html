@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Rew Project</title>
+
+  <!-- Font Awesome (ikon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">Rew<span> Project</span></div>
+  <nav>
+    <ul>    
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>    
+    </nav>
+    </header>        
+  <main class="contact-page container">
+    <header class="contact-header">
+      <h1>Contact</h1>
+      <p class="subtitle">mau tanya tanya? atau ada niatan untuk mengasah skill ku lebih dalam? DM aja suhu..</p>
+    </header>
+
+    <section class="contact-grid">
+      <!-- kiri: info & social -->
+      <aside class="contact-info">
+        <div class="card info-card">
+          <h2>Get in touch</h2>
+          <p class="muted">Pilih cara yang paling enak buat kamu — aku bakal bales secepatnya.</p>
+
+          <ul class="info-list">
+            <li><strong>Email</strong><br><a href="rewganteng078@gmail.com">rewganteng078@gmail.com</a></li>
+            <li><strong>WhatsApp</strong><br><a href="https://wa.me/+6282217288501" target="_blank" rel="noopener">+62 822-1728-8501</a></li>
+            <li><strong>Location</strong><br>Simpang Raya, Indonesia</li>
+              
+          </ul>
+
+          <hr>
+
+          <h3>Follow / DM</h3>
+          <div class="social-row">
+            <!-- Instagram kamu -->
+            <a class="social-btn" href="https://www.instagram.com/_andreeary?igsh=MXc5bjdsOTN0cGszMg==" target="_blank" rel="noopener" aria-label="Instagram aku">
+              <i class="fab fa-instagram"></i>
+              <span class="label">IG — Andre</span>
+            </a>
+
+            <!-- Instagram pacar -->
+            <a class="social-btn" href="https://www.instagram.com/dillaakk?igsh=MTV3aXRjd3F4dGpsdw==" target="_blank" rel="noopener" aria-label="Instagram pacar">
+              <i class="fab fa-instagram"></i>
+              <span class="label">IG — Dilla</span>
+            </a>
+
+            <!-- WhatsApp quick chat -->
+            <a class="social-btn" href="https://wa.me/6282217288501" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+              <span class="label">WA</span>
+            </a>
+
+            <!-- TikTok -->
+            <a class="social-btn" href="https://www.tiktok.com/@andreary29?_t=ZS-901N4Ana2iq&_r=1" target="_blank" rel="noopener" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+              <span class="label">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- kanan: contact form -->
+      <aside class="contact-form-wrap">
+        <div class="card form-card">
+          <h2>Send a message</h2>
+          <form id="contactForm" novalidate>
+            <label>
+              <span class="label-text">Nama</span>
+              <input type="text" name="name" id="name" placeholder="Nama kamu" required>
+            </label>
+
+            <label>
+              <span class="label-text">Email</span>
+              <input type="email" name="email" id="email" placeholder="email@contoh.com" required>
+            </label>
+
+            <label>
+              <span class="label-text">Pesan</span>
+              <textarea name="message" id="message" rows="6" placeholder="Tulis pesanmu..." required></textarea>
+            </label>
+
+            <div class="form-row">
+              <button type="submit" class="btn primary">Kirim Pesan</button>
+              <button type="button" id="resetBtn" class="btn ghost">Reset</button>
+            </div>
+
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="contact.js" defer></script>
+</body>
+</html>

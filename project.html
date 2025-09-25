@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Rew Project</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- link CSS -->
+  <link rel="stylesheet" href="project.css" />
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">Rew<span> Project</span></div>
+  <nav>
+    <ul>    
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>    
+    </nav>
+  </header>
+
+  <!-- Main about area -->
+  <main class="about-page">
+    <section class="about container">
+      <!-- kiri: teks & controls -->
+      <div class="about-left">
+        <h1 class="title reveal">PROJECT</h1>
+        <p class="lead reveal delay-1">
+          Passionate web developer who likes shiny UI and small animations.
+          I build small portfolio sites, interactive pages and micro-animations.
+        </p>
+
+        <div class="stats-grid reveal delay-2">
+          <div class="stat">
+            <span class="stat-number" data-target="18">0</span>
+            <span class="stat-label">Years</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="1">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="0">0</span>
+            <span class="stat-label">Clients</span>
+          </div>
+        </div>
+
+        <h3 class="section-sub reveal delay-3">Skills</h3>
+        <ul class="skills-list reveal delay-4">
+          <li>
+            <div class="skill-label">HTML & CSS</div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct:10%"></div></div>
+          </li>
+          <li>
+            <div class="skill-label">JavaScript</div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct:4%"></div></div>
+          </li>
+          <li>
+            <div class="skill-label">React (basic)</div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct:22%"></div></div>
+          </li>
+        </ul>
+
+        <div class="about-cta reveal delay-5">
+          <a class="btn primary" href="/resume.pdf" download>Download Link</a>
+        </div>
+      </div>
+
+      <!-- kanan: profile card -->
+      <aside class="about-right reveal delay-2">
+        <div class="profile-card">
+          <div class="photo-wrap">
+            <img src="gmbr51.JPG" alt="Foto Rew" id="profile-photo" />
+          </div>
+          <div class="profile-info">
+            <h2>Andre Ary Setiawan</h2>
+            <p>REW</p>
+            <div class="badges">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <!-- Social Icons -->
+<div class="social-icons">
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/_andreeary?igsh=MXc5bjdsOTN0cGszMg==" 
+     class="social" 
+     aria-label="Instagram" 
+     target="_blank" 
+     rel="noopener">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/6282217288501" 
+     class="social" 
+     aria-label="WhatsApp" 
+     target="_blank" 
+     rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- TikTok -->
+  <a href="https://www.tiktok.com/@andreary29?_t=ZS-901N4Ana2iq&_r=1" 
+     class="social" 
+     aria-label="TikTok" 
+     target="_blank" 
+     rel="noopener">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- footer (sederhana) -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Rew Project — Built with ❤ Dilla novela.</p>
+    </div>
+  </footer>
+
+  <script src="project.js"></script>
+</body>
+</html>
